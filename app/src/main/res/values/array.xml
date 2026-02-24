@@ -1,0 +1,31 @@
+<resources>
+    <string-array name="product_units">
+        <item>kg</item>
+        <item>pc</item>
+        <item>bottle</item>
+        <item>pack</item>
+        <item>dozen</item>
+        <item>bundle</item>
+
+    </string-array>
+
+    <string-array name="product_freshness">
+        <item>new</item>
+        <item>good for months</item>
+        <item>expires soon</item>
+        <item>fresh</item>
+        <item>frozen</item>
+        <item>day-old</item>
+
+    </string-array>
+
+
+
+    <string-array name="product_category">
+        <item>Vegetable</item>
+        <item>Fruit</item>
+        <item>Fish</item>
+        <item>Meat</item>
+        <item>Others</item>
+    </string-array>
+</resources>
